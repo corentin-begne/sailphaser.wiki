@@ -1,3 +1,5 @@
-Welcome to the sailphaser wiki!  <br>
-http://www.photonstorm.com/phaser/tutorial-making-your-first-phaser-game  <br>
+Welcome to the sailphaser wiki!  
+
+http://www.photonstorm.com/phaser/tutorial-making-your-first-phaser-game  
+
 http://www.photonstorm.com/phaser/phaser-coding-tips-4
